@@ -1,0 +1,641 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>日产高端精品高清转码_高码率无损转码方案_精品影像交付</title>
+<meta name="description" content="日产高端精品高清转码专注高码率4K片源无损转码与精品影像交付，提供日产高端精品高清转码流程解析、参数建议与团队协作经验。">
+<meta name="keywords" content="日产高端精品高清转码,高码率转码,4K无损转码,精品影像交付">
+<meta name="author" content="日产高端精品高清转码">
+<meta name="theme-color" content="#0f2f3d">
+<link rel="preconnect" href="https://images.unsplash.com">
+<style>
+:root{
+  --brand:#0f5b73;
+  --brand-deep:#0b3b4c;
+  --brand-light:#5fb0c4;
+  --accent:#e2a13c;
+  --ink:#12232b;
+  --ink-2:#3c5560;
+  --line:#dfe8ec;
+  --bg:#f4f8fa;
+  --card:#ffffff;
+  --radius:14px;
+  --shadow:0 10px 30px rgba(15,91,115,.10);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{
+  margin:0;
+  font-family:"Noto Sans SC","PingFang SC","Microsoft YaHei",system-ui,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:1rem;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand);text-decoration:none}
+a:hover{color:var(--brand-deep)}
+h1,h2,h3{line-height:1.3;margin:0 0 .6em}
+h2{font-size:clamp(1.4rem,2.6vw,2rem)}
+h3{font-size:clamp(1.05rem,1.8vw,1.25rem)}
+p{margin:0 0 1em}
+.wrap{width:min(1160px,92%);margin-inline:auto}
+.sr-only{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+
+/* header */
+.site-header{
+  position:sticky;top:0;z-index:80;
+  background:rgba(255,255,255,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.7rem 0}
+.logo{font-size:1.05rem;font-weight:800;color:var(--brand-deep);letter-spacing:.02em;display:flex;align-items:center;gap:.5rem}
+.logo .dot{width:12px;height:12px;border-radius:3px;background:linear-gradient(135deg,var(--brand),var(--accent));display:inline-block;flex:none}
+.nav-toggle{
+  display:none;background:none;border:1px solid var(--line);border-radius:10px;
+  padding:.4rem .7rem;font-size:1rem;color:var(--brand-deep);cursor:pointer;
+}
+.nav ul{display:flex;gap:1.1rem;list-style:none;margin:0;padding:0}
+.nav a{
+  font-size:.95rem;color:var(--ink-2);padding:.3rem 0;position:relative;
+  transition:color .2s;
+}
+.nav a:hover,.nav a:focus-visible{color:var(--brand)}
+.nav a::after{
+  content:"";position:absolute;left:0;bottom:-2px;height:2px;width:0;background:var(--accent);
+  transition:width .25s;
+}
+.nav a:hover::after,.nav a:focus-visible::after{width:100%}
+.nav a:focus-visible{outline:2px solid var(--brand-light);outline-offset:4px;border-radius:4px}
+
+/* hero */
+.hero{
+  position:relative;color:#fff;overflow:hidden;
+  background:linear-gradient(120deg,var(--brand-deep),var(--brand) 55%,#2c8a9e);
+}
+.hero::after{
+  content:"";position:absolute;inset:0;
+  background:radial-gradient(circle at 78% 18%,rgba(226,161,60,.30),transparent 52%);
+}
+.hero-grid{
+  position:relative;z-index:1;
+  display:grid;grid-template-columns:1.1fr .9fr;gap:2.4rem;align-items:center;
+  padding:clamp(2.6rem,6vw,5rem) 0;
+}
+.hero h1{font-size:clamp(1.7rem,4.2vw,2.85rem);margin-bottom:.5em}
+.hero .sub{color:#d5e8ee;font-size:clamp(.95rem,1.6vw,1.1rem);max-width:38em}
+.hero-cta{display:flex;flex-wrap:wrap;gap:.8rem;margin-top:1.4rem}
+.btn{
+  display:inline-block;padding:.72rem 1.5rem;border-radius:999px;font-weight:700;font-size:.95rem;
+  border:1px solid transparent;cursor:pointer;transition:transform .18s,box-shadow .18s,background .18s;
+}
+.btn-primary{background:var(--accent);color:#1d1305;box-shadow:0 8px 20px rgba(226,161,60,.35)}
+.btn-primary:hover{transform:translateY(-2px);color:#1d1305}
+.btn-ghost{border-color:rgba(255,255,255,.55);color:#fff}
+.btn-ghost:hover{background:rgba(255,255,255,.12);color:#fff}
+.hero-media{border-radius:var(--radius);overflow:hidden;box-shadow:0 24px 50px rgba(0,0,0,.28)}
+.hero-media img{aspect-ratio:4/3;object-fit:cover;width:100%}
+.hero-badges{display:flex;flex-wrap:wrap;gap:.5rem;margin-top:1.2rem}
+.badge{
+  background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.28);
+  padding:.28rem .8rem;border-radius:999px;font-size:.8rem;color:#e8f5f8;
+}
+
+/* section */
+.section{padding:clamp(2.4rem,6vw,4.2rem) 0}
+.section-head{max-width:56em;margin-bottom:1.8rem}
+.section-head .eyebrow{
+  font-size:.8rem;font-weight:700;letter-spacing:.14em;color:var(--brand);text-transform:uppercase;
+}
+.section-head p{color:var(--ink-2)}
+.section-alt{background:#eaf2f5}
+
+/* cards grid */
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:1.3rem}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.4rem 1.3rem;box-shadow:0 2px 8px rgba(15,91,115,.05);
+  transition:transform .22s,box-shadow .22s,border-color .22s;
+  display:flex;flex-direction:column;
+}
+.card:hover{transform:translateY(-5px);box-shadow:var(--shadow);border-color:var(--brand-light)}
+.card h3{color:var(--brand-deep);margin-bottom:.4em}
+.card p{color:var(--ink-2);font-size:.95rem;margin-bottom:.6em}
+.card .meta{font-size:.8rem;color:var(--brand);margin-top:auto;font-weight:600}
+
+/* about */
+.about-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:2rem;align-items:center}
+.about-figure{border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow)}
+.about-figure img{width:100%;aspect-ratio:16/10;object-fit:cover}
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(120px,1fr));gap:1rem;margin-top:1.4rem}
+.stat{background:#fff;border:1px solid var(--line);border-radius:12px;padding:.9rem 1rem}
+.stat strong{display:block;font-size:1.5rem;color:var(--brand);font-family:Georgia,serif}
+.stat span{font-size:.82rem;color:var(--ink-2)}
+
+/* filter */
+.toolbar{display:flex;flex-wrap:wrap;gap:.6rem;align-items:center;margin-bottom:1.4rem}
+.input{
+  flex:1 1 220px;max-width:320px;padding:.6rem .9rem;border:1px solid var(--line);
+  border-radius:10px;font-size:.92rem;color:var(--ink);background:#fff;
+}
+.input:focus{outline:2px solid var(--brand-light);outline-offset:1px;border-color:var(--brand-light)}
+.chip{
+  border:1px solid var(--line);background:#fff;color:var(--ink-2);
+  padding:.42rem 1rem;border-radius:999px;font-size:.86rem;cursor:pointer;
+  transition:background .18s,color .18s,border-color .18s;
+}
+.chip:hover{border-color:var(--brand-light);color:var(--brand)}
+.chip.active{background:var(--brand);color:#fff;border-color:var(--brand)}
+.chip:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+#noResult{display:none;color:var(--ink-2);font-size:.92rem;padding:.8rem 0}
+
+/* media cards with actions */
+.media-card{overflow:hidden;padding:0}
+.media-card figure{margin:0;position:relative;overflow:hidden}
+.media-card img{aspect-ratio:16/9;object-fit:cover;transition:transform .4s}
+.media-card:hover img{transform:scale(1.05)}
+.media-card .body{padding:1.1rem 1.2rem 1.2rem;display:flex;flex-direction:column;gap:.5rem}
+.actions{display:flex;flex-wrap:wrap;gap:.5rem;margin-top:.5rem}
+.act{
+  display:inline-flex;align-items:center;gap:.35rem;
+  border:1px solid var(--line);background:#fff;border-radius:999px;
+  padding:.32rem .8rem;font-size:.82rem;color:var(--ink-2);cursor:pointer;
+  transition:all .18s;
+}
+.act:hover{border-color:var(--brand-light);color:var(--brand)}
+.act.liked{background:#fdeceb;border-color:#f0b4ae;color:#c0392b}
+.act.saved{background:#eaf5ee;border-color:#a8d6b8;color:#1c7a45}
+.act:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+
+/* workflow */
+.steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:1.2rem;counter-reset:step}
+.step{
+  position:relative;background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.4rem 1.2rem 1.2rem;
+}
+.step::before{
+  counter-increment:step;content:counter(step);
+  position:absolute;top:-14px;left:1.2rem;
+  width:32px;height:32px;border-radius:50%;background:var(--brand);color:#fff;
+  display:grid;place-items:center;font-weight:700;font-size:.9rem;
+}
+.step h3{margin-top:.4em;font-size:1.02rem;color:var(--brand-deep)}
+.step p{font-size:.9rem;color:var(--ink-2);margin:0}
+
+/* faq */
+.faq-list{display:flex;flex-direction:column;gap:.7rem;max-width:52em}
+details.faq{
+  background:#fff;border:1px solid var(--line);border-radius:12px;padding:.9rem 1.1rem;
+  transition:border-color .2s,box-shadow .2s;
+}
+details.faq[open]{border-color:var(--brand-light);box-shadow:0 6px 18px rgba(15,91,115,.08)}
+details.faq summary{
+  cursor:pointer;font-weight:700;color:var(--brand-deep);list-style:none;
+  display:flex;justify-content:space-between;gap:1rem;align-items:center;
+}
+details.faq summary::-webkit-details-marker{display:none}
+details.faq summary::after{
+  content:"+";font-size:1.2rem;color:var(--brand);transition:transform .2s;flex:none;
+}
+details.faq[open] summary::after{content:"−"}
+details.faq p{margin:.8rem 0 0;font-size:.92rem;color:var(--ink-2)}
+
+/* footer */
+.site-footer{
+  background:var(--brand-deep);color:#cfe2e9;margin-top:0;padding:2.4rem 0 1.4rem;
+}
+.footer-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:1.6rem}
+.site-footer h3{color:#fff;font-size:1rem;margin-bottom:.7em}
+.site-footer a{color:#b9d7e0;font-size:.9rem}
+.site-footer a:hover{color:#fff}
+.site-footer p,.site-footer li{font-size:.88rem;color:#a9c6d0}
+.site-footer ul{list-style:none;padding:0;margin:0;display:flex;flex-direction:column;gap:.4rem}
+.footer-bottom{
+  border-top:1px solid rgba(255,255,255,.14);margin-top:1.8rem;padding-top:1rem;
+  font-size:.82rem;color:#8fb0bc;display:flex;flex-wrap:wrap;gap:.6rem;justify-content:space-between;
+}
+
+/* toast & back to top */
+#toast{
+  position:fixed;left:50%;bottom:90px;transform:translate(-50%,20px);
+  background:var(--brand-deep);color:#fff;padding:.6rem 1.2rem;border-radius:999px;
+  font-size:.88rem;opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;z-index:120;
+  box-shadow:0 10px 24px rgba(0,0,0,.25);
+}
+#toast.show{opacity:1;transform:translate(-50%,0)}
+#toTop{
+  position:fixed;right:18px;bottom:18px;width:46px;height:46px;border-radius:50%;
+  border:none;background:var(--brand);color:#fff;font-size:1.1rem;cursor:pointer;
+  opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;z-index:100;
+  box-shadow:0 8px 20px rgba(15,91,115,.35);
+}
+#toTop.show{opacity:1;pointer-events:auto}
+#toTop:hover{transform:translateY(-3px)}
+#toTop:focus-visible{outline:2px solid var(--accent);outline-offset:3px}
+
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;gap:1.8rem}
+  .hero-media img{aspect-ratio:16/9}
+}
+@media (max-width:768px){
+  .nav-toggle{display:inline-block}
+  .nav{position:absolute;left:0;right:0;top:100%;background:#fff;border-bottom:1px solid var(--line);
+    display:none;box-shadow:0 12px 24px rgba(15,91,115,.12)}
+  .nav.open{display:block}
+  .nav ul{flex-direction:column;gap:0;padding:.4rem 1rem 1rem}
+  .nav li{border-bottom:1px solid var(--line)}
+  .nav li:last-child{border-bottom:none}
+  .nav a{display:block;padding:.8rem 0;font-size:1rem}
+  .header-inner{position:relative}
+  .section{padding:2rem 0}
+  .footer-bottom{flex-direction:column;gap:.3rem}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none!important;transition:none!important;scroll-behavior:auto!important}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="logo" href="#top"><span class="dot"></span>日产高端精品高清转码</a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav">菜单</button>
+    <nav class="nav" id="mainNav" aria-label="站点导航">
+      <ul>
+        <li><a href="#intro">项目定位</a></li>
+        <li><a href="#values">交付价值</a></li>
+        <li><a href="#works">精品案例</a></li>
+        <li><a href="#workflow">转码流程</a></li>
+        <li><a href="#faq">常见问题</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <section class="hero" aria-labelledby="heroTitle">
+    <div class="wrap hero-grid">
+      <div>
+        <h1 id="heroTitle">日产高端精品高清转码</h1>
+        <p class="sub">面向精品影像团队，建立从母版接收、参数校对到成片交付的可复用高清转码通道。以稳定的高码率输出、可核查的元数据与清晰的交付记录，让每一批日产高端精品高清转码任务都能被完整追溯。</p>
+        <div class="hero-cta">
+          <a class="btn btn-primary" href="#works">查看案例</a>
+          <a class="btn btn-ghost" href="#workflow">了解流程</a>
+        </div>
+        <div class="hero-badges">
+          <span class="badge">高码率输出</span>
+          <span class="badge">母版校验</span>
+          <span class="badge">批量队列</span>
+          <span class="badge">交付留痕</span>
+        </div>
+      </div>
+      <div class="hero-media">
+        <img src="https://images.unsplash.com/photo-1492619375914-88005aa9e8fb?auto=format&fit=crop&w=900&q=70" alt="转码工作台上多屏监看的高清影像画面" loading="eager">
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="intro" aria-labelledby="introTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <div class="eyebrow">项目定位</div>
+        <h2 id="introTitle">让每一帧都经得起放大检查</h2>
+        <p>日产高端精品高清转码的核心不在于把画面变小，而在于把信息保真地搬到新的容器里。我们围绕精品内容的生产节奏，建立了一套以母版为基准、以交付清单为终点的作业方式。</p>
+      </div>
+      <div class="cards">
+        <article class="card">
+          <h3>母版一致性</h3>
+          <p>转码前先比对母版的帧率、色彩空间与时间码，确保日产高端精品高清转码的输出在时基上与原始素材逐帧对齐，避免二次剪辑中的错位。</p>
+          <span class="meta">输入校验</span>
+        </article>
+        <article class="card">
+          <h3>高码率策略</h3>
+          <p>针对精品影像的细节密度，采用可变码率与分段码率控制，在运动场景与静态图文之间取得平衡，让高清转码后的锐度与纹理完整保留。</p>
+          <span class="meta">参数设定</span>
+        </article>
+        <article class="card">
+          <h3>批量排队</h3>
+          <p>长尾关键词所指向的多条片源可以同批进入队列，统一调度算力与磁盘占用，按项目优先级输出，减少日产高端精品高清转码任务的等待时间。</p>
+          <span class="meta">任务调度</span>
+        </article>
+        <article class="card">
+          <h3>交付留痕</h3>
+          <p>每条输出都附带文件名规则、校验值与参数快照，方便后期回查。清晰的高清转码记录，是团队之间信任成本最低的沟通方式。</p>
+          <span class="meta">结果归档</span>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="section section-alt" id="values" aria-labelledby="valuesTitle">
+    <div class="wrap about-grid">
+      <div class="about-figure">
+        <img src="https://images.unsplash.com/photo-1526374965328-7f61d4dc18c5?auto=format&fit=crop&w=900&q=70" alt="显示高码率数据曲线与转码队列的监看屏幕" loading="lazy">
+      </div>
+      <div>
+        <div class="eyebrow">交付价值</div>
+        <h2 id="valuesTitle">精品影像为什么值得多花一道工序</h2>
+        <p>精品内容的观看距离更近、屏幕更大，任何压缩痕迹都会被放大。日产高端精品高清转码把注意力放在细节保护上：边缘不糊、暗部不塌、渐变不产生色带。</p>
+        <p>同时，稳定的输出参数让素材在不同平台之间传递时保持一致，后期调色与字幕合成不必反复猜测版本差异，整体返工率明显下降。</p>
+        <div class="stats">
+          <div class="stat"><strong>4K</strong><span>常见输入规格</span></div>
+          <div class="stat"><strong>ProRes</strong><span>中间格式参考</span></div>
+          <div class="stat"><strong>H.265</strong><span>高压缩效率编码</span></div>
+          <div class="stat"><strong>24h</strong><span>批次交付节奏</span></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="works" aria-labelledby="worksTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <div class="eyebrow">精品案例</div>
+        <h2 id="worksTitle">按类型筛选高清转码项目</h2>
+        <p>以下为不同题材的日产高端精品高清转码实践，可按类型筛选或输入关键词检索，快速定位与当前项目接近的参考案例。</p>
+      </div>
+
+      <div class="toolbar" role="search">
+        <input class="input" id="searchInput" type="search" placeholder="搜索案例、编码格式或场景" aria-label="搜索案例">
+        <button class="chip active" data-filter="all" type="button">全部</button>
+        <button class="chip" data-filter="film" type="button">纪录片</button>
+        <button class="chip" data-filter="product" type="button">商品短片</button>
+        <button class="chip" data-filter="event" type="button">活动记录</button>
+        <button class="chip" data-filter="archive" type="button">影像归档</button>
+      </div>
+      <p id="noResult">没有匹配到相关案例，换个关键词或切换筛选项再试一次。</p>
+
+      <div class="cards" id="worksGrid">
+        <article class="card media-card" data-type="film" data-tags="纪录片 4K H.265 调色">
+          <figure><img src="https://images.unsplash.com/photo-1485846234645-a62644f84728?auto=format&fit=crop&w=800&q=70" alt="纪录片片场的电影摄影机与取景监视器" loading="lazy"></figure>
+          <div class="body">
+            <h3>纪实长片母版转码</h3>
+            <p>以保留现场质感为目标，日产高端精品高清转码在低照度段落提高码率分配，暗部层次留存完整。</p>
+            <div class="actions">
+              <button class="act like" type="button" aria-pressed="false">👍 点赞 <b>128</b></button>
+              <button class="act save" type="button" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card media-card" data-type="product" data-tags="商品短片 高速摄影 锐度">
+          <figure><img src="https://images.unsplash.com/photo-1505740420928-5e560c06d30e?auto=format&fit=crop&w=800&q=70" alt="商品短片中呈现的精致产品特写画面" loading="lazy"></figure>
+          <div class="body">
+            <h3>商品短片细节强化</h3>
+            <p>针对金属与玻璃材质的高反差边缘，高清转码采用精细量化参数，抑制块效应，保持轮廓干净。</p>
+            <div class="actions">
+              <button class="act like" type="button" aria-pressed="false">👍 点赞 <b>96</b></button>
+              <button class="act save" type="button" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card media-card" data-type="event" data-tags="活动记录 多机位 时间码">
+          <figure><img src="https://images.unsplash.com/photo-1470229722913-7c0e2dbbafd3?auto=format&fit=crop&w=800&q=70" alt="大型活动现场的灯光与多机位拍摄场景" loading="lazy"></figure>
+          <div class="body">
+            <h3>多机位活动成片合成</h3>
+            <p>统一输入时间码后批量输出，规避不同机身帧率混剪问题，日产高端精品高清转码让剪辑对轨更省心。</p>
+            <div class="actions">
+              <button class="act like" type="button" aria-pressed="false">👍 点赞 <b>74</b></button>
+              <button class="act save" type="button" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card media-card" data-type="archive" data-tags="影像归档 长期保存 校验值">
+          <figure><img src="https://images.unsplash.com/photo-1590650153855-d9e808231d41?auto=format&fit=crop&w=800&q=70" alt="用于影像归档的存储设备与数据标识" loading="lazy"></figure>
+          <div class="body">
+            <h3>资料库影像长期保存</h3>
+            <p>归档版本强调可解码性与元数据完整，高清转码输出附带校验值，便于多年后重建播放环境。</p>
+            <div class="actions">
+              <button class="act like" type="button" aria-pressed="false">👍 点赞 <b>61</b></button>
+              <button class="act save" type="button" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="section section-alt" id="workflow" aria-labelledby="workflowTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <div class="eyebrow">转码流程</div>
+        <h2 id="workflowTitle">四步完成一批精品高清转码</h2>
+        <p>流程的价值在于可重复。日产高端精品高清转码把经验固化成四个动作，新成员按步骤执行即可得到稳定结果。</p>
+      </div>
+      <div class="steps">
+        <div class="step">
+          <h3>素材接收</h3>
+          <p>登记母版信息与拍摄参数，确认文件名规范，避免后续高清转码时出现版本混淆。</p>
+        </div>
+        <div class="step">
+          <h3>参数校对</h3>
+          <p>核对帧率、分辨率、色彩空间与音频轨，形成本次日产高端精品高清转码的参数快照。</p>
+        </div>
+        <div class="step">
+          <h3>排队输出</h3>
+          <p>按项目优先级进入队列，分段输出高码率成片，同时记录算力占用与耗时数据。</p>
+        </div>
+        <div class="step">
+          <h3>检验交付</h3>
+          <p>抽帧比对画质、检查音画同步与文件校验值，通过后打包交付并归档记录。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="faq" aria-labelledby="faqTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <div class="eyebrow">常见问题</div>
+        <h2 id="faqTitle">关于高清转码的问答</h2>
+        <p>以下问题来自日常沟通，涵盖码率取舍、格式选择与交付节奏，供项目决策时参考。</p>
+      </div>
+      <div class="faq-list">
+        <details class="faq" open>
+          <summary>高码率是否一定意味着更好的画质？</summary>
+          <p>码率只是因素之一。日产高端精品高清转码更关注码率分配方式：运动剧烈或细节密集的段落需要更高码率，静态画面则可适当收紧。合理分配比单纯堆高数值更有效。</p>
+        </details>
+        <details class="faq">
+          <summary>中间格式与交付格式如何区分？</summary>
+          <p>中间格式用于剪辑与调色阶段的多次读写，强调低损耗；交付格式面向播放与分发，强调体积与兼容性。高清转码通常先产出中间版本，再派生最终版本。</p>
+        </details>
+        <details class="faq">
+          <summary>一批素材需要多久完成转码？</summary>
+          <p>取决于素材总量、分辨率与并行队列长度。常规精品项目按批次安排，日产高端精品高清转码任务会在当天完成大部分输出，超大素材集则分阶段推进。</p>
+        </details>
+        <details class="faq">
+          <summary>如何确认转码结果没有画质损失？</summary>
+          <p>抽帧比对是最直观的方式，辅以参数快照与校验值记录。若出现明显偏色或细节丢失，可回溯到输入环节重新设置日产高端精品高清转码参数。</p>
+        </details>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h3>日产高端精品高清转码</h3>
+        <p>专注高码率输出、母版校验与批量交付的高清转码实践，为精品影像提供稳定的技术通道。</p>
+      </div>
+      <div>
+        <h3>站点导航</h3>
+        <ul>
+          <li><a href="#intro">项目定位</a></li>
+          <li><a href="#values">交付价值</a></li>
+          <li><a href="#works">精品案例</a></li>
+          <li><a href="#workflow">转码流程</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>常用标签</h3>
+        <ul>
+          <li><a href="#works">高码率转码</a></li>
+          <li><a href="#works">4K无损转码</a></li>
+          <li><a href="#works">精品影像交付</a></li>
+          <li><a href="#faq">参数建议</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>联系与协作</h3>
+        <p>欢迎影视后期、品牌影像与资料归档团队沟通需求，共同确定日产高端精品高清转码的参数与交付节奏。</p>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 日产高端精品高清转码 · 精品影像技术实践</span>
+      <button class="act" id="copyLink" type="button" style="background:transparent;color:#cfe2e9;border-color:rgba(255,255,255,.3)">复制页面链接</button>
+    </div>
+  </div>
+</footer>
+
+<button id="toTop" type="button" aria-label="回到顶部">↑</button>
+<div id="toast" role="status" aria-live="polite"></div>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"WebSite",
+  "name":"日产高端精品高清转码",
+  "url":"https://example.com/",
+  "inLanguage":"zh-CN",
+  "description":"日产高端精品高清转码专注高码率4K片源无损转码与精品影像交付。",
+  "publisher":{
+    "@type":"Organization",
+    "name":"日产高端精品高清转码",
+    "description":"提供高码率输出、母版校验与批量交付的高清转码服务"
+  }
+}
+</script>
+
+<script>
+(function(){
+  /* 移动端导航折叠 */
+  var navToggle = document.getElementById('navToggle');
+  var mainNav = document.getElementById('mainNav');
+  navToggle.addEventListener('click', function(){
+    var open = mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  mainNav.querySelectorAll('a').forEach(function(a){
+    a.addEventListener('click', function(){
+      mainNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+    });
+  });
+
+  /* Toast */
+  var toast = document.getElementById('toast');
+  var toastTimer;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2000);
+  }
+
+  /* 筛选 + 搜索 */
+  var grid = document.getElementById('worksGrid');
+  var cards = Array.prototype.slice.call(grid.querySelectorAll('.media-card'));
+  var chips = Array.prototype.slice.call(document.querySelectorAll('.chip'));
+  var searchInput = document.getElementById('searchInput');
+  var noResult = document.getElementById('noResult');
+  var currentFilter = 'all';
+
+  function applyFilter(){
+    var kw = searchInput.value.trim().toLowerCase();
+    var visible = 0;
+    cards.forEach(function(card){
+      var typeOk = currentFilter === 'all' || card.dataset.type === currentFilter;
+      var text = (card.textContent + ' ' + (card.dataset.tags || '')).toLowerCase();
+      var kwOk = !kw || text.indexOf(kw) > -1;
+      var show = typeOk && kwOk;
+      card.style.display = show ? '' : 'none';
+      if(show) visible++;
+    });
+    noResult.style.display = visible === 0 ? 'block' : 'none';
+  }
+
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.classList.remove('active'); });
+      chip.classList.add('active');
+      currentFilter = chip.dataset.filter;
+      applyFilter();
+    });
+  });
+  searchInput.addEventListener('input', applyFilter);
+
+  /* 点赞 & 收藏 */
+  grid.querySelectorAll('.act.like').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var b = btn.querySelector('b');
+      var n = parseInt(b.textContent, 10);
+      var liked = btn.classList.toggle('liked');
+      b.textContent = liked ? n + 1 : n - 1;
+      btn.setAttribute('aria-pressed', liked ? 'true' : 'false');
+      btn.firstChild.nodeValue = liked ? '👍 已赞 ' : '👍 点赞 ';
+    });
+  });
+  grid.querySelectorAll('.act.save').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var saved = btn.classList.toggle('saved');
+      btn.setAttribute('aria-pressed', saved ? 'true' : 'false');
+      btn.textContent = saved ? '★ 已收藏' : '☆ 收藏';
+      showToast(saved ? '已加入收藏列表' : '已取消收藏');
+    });
+  });
+
+  /* 复制链接 */
+  document.getElementById('copyLink').addEventListener('click', function(){
+    var url = window.location.href;
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){
+        showToast('页面链接已复制');
+      }).catch(function(){ showToast('复制失败，请手动复制地址栏'); });
+    }else{
+      showToast('当前浏览器不支持一键复制');
+    }
+  });
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 400){ toTop.classList.add('show'); }
+    else{ toTop.classList.remove('show'); }
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+})();
+</script>
+</body>
+</html>
